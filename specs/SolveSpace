@@ -1,0 +1,32 @@
+# Spec for tools/riscpkg.py: SolveSpace.
+Package: SolveSpace
+Section: Graphics
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: MesaLibs (>= 20.3.5.0.24), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
+Suggests: CuraSlice
+Components: Apps.Graphics.!SolveSpace (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-solvespace
+Description: Parametric 2D and 3D CAD (test build)
+ SolveSpace, the constraint-based CAD program, with a native RISC OS
+ desktop interface. Sketch with lines, rectangles, circles and arcs,
+ give them dimensions and constraints, and extrude, lathe or revolve
+ them into solids; build parts up in steps you can go back and change;
+ export STL, STEP, DXF, SVG and PDF. File > Slice... hands a part to
+ CuraSlice for 3D printing. Draws with OpenGL ES through MesaLibs, on
+ the graphics processor where RISC3D has a driver (V3DRender on a
+ Raspberry Pi 4). A test build: tried with simple parts on a Pi 4.
+ Needs RISC OS 5 and about 60 MB of free memory.
+Build-Map: !SolveSpace -> Apps/Graphics/!SolveSpace
+Build-Notice: SolveSpace, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-solvespace/releases
+ .
+ SolveSpace is free software under the GNU General Public License,
+ version 3 or later; it includes FreeType, libpng, libdxfrw, zlib,
+ UnixLib and GCC's runtime, each under its own licence. The licences
+ follow.
+Build-Copyright: !SolveSpace/COPYING
+Build-Copyright: !SolveSpace/Licences

@@ -1,0 +1,34 @@
+# Spec for tools/riscpkg.py: CuraSlice.
+Package: CuraSlice
+Section: Graphics
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
+Suggests: SolveSpace
+Components: Apps.Graphics.!CuraSlice (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-curaengine
+Description: Slicer for 3D printers: STL models to G-code (test build)
+ A desktop front end for CuraEngine 5.14.0, the slicer inside UltiMaker
+ Cura, with Cura's printer definitions (614 printers). Drop an STL
+ file on it, choose the printer, set layer height, infill,
+ temperatures, supports and adhesion, and click Slice; the engine runs
+ as its own task and the window shows its progress. A Printer settings
+ window holds each machine's bed size, nozzle, speeds, retraction and
+ start and end G-code. Saves G-code to the printer's SD card or USB
+ stick, with short 8.3 names if the printer needs them. Takes parts
+ straight from SolveSpace. A test build: nothing made with it has been
+ printed yet. Needs RISC OS 5.
+Build-Map: !CuraSlice -> Apps/Graphics/!CuraSlice
+Build-Notice: CuraSlice, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-curaengine/releases
+ .
+ CuraEngine is free software under the GNU Affero General Public
+ License, version 3 or later; the printer definitions are from Cura
+ (LGPL version 3); the build also includes Clipper, Boost, fmt, spdlog,
+ range-v3, RapidJSON, stb, zlib, libpng, UnixLib and GCC's runtime,
+ each under its own licence. The licences follow.
+Build-Copyright: !CuraSlice/COPYING
+Build-Copyright: !CuraSlice/Licences

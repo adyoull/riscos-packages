@@ -17,6 +17,7 @@ the others. The list is also on <https://adyoull.github.io/riscos-packages/>.
 | AddrSpace | 0.1.0.0.1-1 | Shows what is using RISC OS's logical address space |
 | ClassiCube | 1.3.9.0.3-1 | Block-building game compatible with Minecraft Classic |
 | ClawsMail | 4.4.0.0.29-1 | Claws Mail email client (GTK 3) |
+| CuraSlice | 5.14.0.0.4-1 | Slicer for 3D printers: STL models to G-code (test build) |
 | FFmpeg | 5.1.10.0.25-1 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
 | fheroes2 | 1.1.17.0.5-1 | Free re-creation of the Heroes of Might and Magic II engine |
 | Folio | 0.0.1.0.79-1 | Reader for PDF and ebook files, built on MuPDF |
@@ -50,8 +51,9 @@ the others. The list is also on <https://adyoull.github.io/riscos-packages/>.
 | RDPServer | 0.2.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.32.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.3.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
-| RISC3D | 0.11.0.5-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
+| RISC3D | 0.13.0.5-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
+| SolveSpace | 3.3.0.5-1 | Parametric 2D and 3D CAD (test build) |
 | TORCS | 1.3.7.0.7-1 | The Open Racing Car Simulator, a 3D racing game |
 | TORCS-Tracks | 1.3.7.0.3-1 | All 29 extra tracks for TORCS |
 | TORCS-Tracks-DirtOval | 1.3.7.0.3-1 | Dirt and oval tracks for TORCS |
