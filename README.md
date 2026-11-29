@@ -38,7 +38,7 @@ the others. The list is also on <https://adyoull.github.io/riscos-packages/>.
 | LumenRaw | 1.5.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
 | LumenWebP | 1.0.0.1-1 | WebP pictures in Lumen |
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
-| MesaLibs | 20.3.5.0.24-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
+| MesaLibs | 20.3.5.0.26-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | OpenTTD | 15.3.0.1-1 | Open-source transport simulation game (OpenTTD 15.3) |
