@@ -715,6 +715,9 @@ a {{ color:var(--acc) }}
 <p><code>{index_url}</code></p>
 <p>then choose <b>Update lists</b>. The packages below then show in PackMan
 with the rest.</p>
+<p>If you can't see them, update PackMan to 0.9.8 or later: PackMan 0.9.7
+doesn't show packages for ARMv7 with VFPv3, which most of these are. You also
+need CaCertificates installed, as the list is fetched over https.</p>
 <h2>Packages</h2>
 <table><tr><th>Package</th><th>Version</th><th>Description</th><th>Size</th></tr>
 {rows}

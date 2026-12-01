@@ -9,7 +9,11 @@ In PackMan, choose **Sources…** from the icon bar menu, add
     https://adyoull.github.io/riscos-packages/pkg/index
 
 and choose **Update lists**. The packages then show in PackMan alongside
-the others. The list is also on <https://adyoull.github.io/riscos-packages/>.
+the others.
+
+If you can't see them, update PackMan to 0.9.8 or later: PackMan 0.9.7
+doesn't show packages for ARMv7 with VFPv3, which most of these are. You
+also need CaCertificates installed, as the list is fetched over https. The list is also on <https://adyoull.github.io/riscos-packages/>.
 
 | Package | Version | What it is |
 |---|---|---|
@@ -32,7 +36,7 @@ the others. The list is also on <https://adyoull.github.io/riscos-packages/>.
 | GTKLibs | 3.24.52.0.34-1 | GTK 3 for RISC OS: the shared libraries riscos-gtk programs use |
 | Julius | 1.8.0.0.1-1 | Open-source engine for Caesar III, the Roman city-building game |
 | L3afpad | 0.8.18.1.11.0.38-1 | L3afpad simple text editor (GTK 3) |
-| Lumen | 0.0.44.0.1-1 | Photo library and non-destructive photo editor |
+| Lumen | 0.0.45.0.1-1 | Photo library and non-destructive photo editor |
 | LumenHEIF | 1.3.0.1-1 | HEIF and AVIF photos in Lumen |
 | LumenLens | 1.0.0.1-1 | Lens profiles for Lumen's Lens Correction |
 | LumenRaw | 1.5.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
