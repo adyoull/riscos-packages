@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
-Suggests: SolveSpace
+Suggests: SolveSpace (>= 3.3.0.6)
 Components: Apps.Graphics.!CuraSlice (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-curaengine
 Description: Slicer for 3D printers: STL models to G-code (test build)
@@ -19,7 +19,7 @@ Description: Slicer for 3D printers: STL models to G-code (test build)
  window holds each machine's bed size, nozzle, speeds, retraction and
  start and end G-code. Saves G-code to the printer's SD card or USB
  stick, with short 8.3 names if the printer needs them. Takes parts
- straight from SolveSpace. A test build: nothing made with it has been
+ straight from SolveSpace, and STEP files through it. A test build: nothing made with it has been
  printed yet. Needs RISC OS 5.
 Build-Map: !CuraSlice -> Apps/Graphics/!CuraSlice
 Build-Notice: CuraSlice, packaged for PackMan from the release zip on
