@@ -15,8 +15,8 @@ Description: Parametric 2D and 3D CAD (test build)
  desktop interface. Sketch with lines, rectangles, circles and arcs,
  give them dimensions and constraints, and extrude, lathe or revolve
  them into solids; build parts up in steps you can go back and change;
- open STEP files (converted by OpenCASCADE); export STL, STEP, DXF,
- SVG and PDF. File > Slice... hands a part to CuraSlice for 3D
+ open FreeCAD documents (.FCStd) and STEP files (converted by
+ OpenCASCADE); export STL, STEP, DXF, SVG and PDF. File > Slice... hands a part to CuraSlice for 3D
  printing. Draws with OpenGL ES through MesaLibs, on the graphics
  processor where RISC3D has a driver (V3DRender on a
  Raspberry Pi 4). A test build: tried with simple parts on a Pi 4.

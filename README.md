@@ -57,7 +57,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | ReelEdit | 0.3~beta.3.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
 | RISC3D | 0.13.0.5-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
-| SolveSpace | 3.3.0.6-1 | Parametric 2D and 3D CAD (test build) |
+| SolveSpace | 3.3.0.7-1 | Parametric 2D and 3D CAD (test build) |
 | TORCS | 1.3.7.0.7-1 | The Open Racing Car Simulator, a 3D racing game |
 | TORCS-Tracks | 1.3.7.0.3-1 | All 29 extra tracks for TORCS |
 | TORCS-Tracks-DirtOval | 1.3.7.0.3-1 | Dirt and oval tracks for TORCS |
