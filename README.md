@@ -36,15 +36,16 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | GTKLibs | 3.24.52.0.34-1 | GTK 3 for RISC OS: the shared libraries riscos-gtk programs use |
 | Julius | 1.8.0.0.1-1 | Open-source engine for Caesar III, the Roman city-building game |
 | L3afpad | 0.8.18.1.11.0.38-1 | L3afpad simple text editor (GTK 3) |
-| Lumen | 0.0.45.0.1-1 | Photo library and non-destructive photo editor |
-| LumenHEIF | 1.3.0.1-1 | HEIF and AVIF photos in Lumen |
+| Lumen | 0.0.46.0.1-1 | Photo library and non-destructive photo editor |
+| LumenHEIF | 1.4.0.1-1 | HEIF and AVIF photos in Lumen |
 | LumenLens | 1.0.0.1-1 | Lens profiles for Lumen's Lens Correction |
-| LumenRaw | 1.5.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
+| LumenRaw | 1.7.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
 | LumenWebP | 1.0.0.1-1 | WebP pictures in Lumen |
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
 | MesaLibs | 20.3.5.0.27-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
+| Octave | 11.3.0.0.1-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenTTD | 15.3.0.1-1 | Open-source transport simulation game (OpenTTD 15.3) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
 | OpenTTD-OpenSFX | 14.1.0.7-1 | Sound effects for OpenTTD (OpenSFX) |

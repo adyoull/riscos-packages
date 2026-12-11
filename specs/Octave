@@ -1,0 +1,32 @@
+# Spec for tools/riscpkg.py: GNU Octave.
+Package: Octave
+Section: Mathematics
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: MesaLibs (>= 20.3.5.0.27), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
+Suggests: NetSurf
+Components: Apps.Science.!Octave (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-octave
+Description: GNU Octave 11.3: numerical computing, mostly MATLAB-compatible
+ A high-level language for numerical computing, as a RISC OS desktop
+ application: a console with Files, Workspace, Command History and Help
+ windows; linear algebra (OpenBLAS), FFTs, sparse matrices, ODE/DAE
+ solvers and optimisation; 2D and 3D figures drawn by the graphics
+ hardware through MesaLibs and RISC3D, which you can rotate, zoom and
+ save as PNG or JPEG. A Study window builds a data study from menus and
+ publishes it as a web page. Uses every core when the MWC module is
+ loaded, one otherwise. Needs about 128 MB of free memory; SparkFS for
+ zip and tar.
+Build-Map: !Octave -> Apps/Science/!Octave
+Build-Notice: Octave, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-octave/releases
+ .
+ GNU Octave is free software under the GNU General Public License,
+ version 3 or later. The libraries built into it (SuiteSparse, SUNDIALS,
+ FFTW, OpenBLAS, GLPK, Qhull, ARPACK, PCRE2, FreeType, libpng, zlib,
+ UnixLib and others) keep their own licences. The complete source is on
+ the release page. The licences follow.
+Build-Copyright: !Octave/Licences
