@@ -24,7 +24,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | CuraSlice | 5.14.0.0.6-1 | Slicer for 3D printers: STL models to G-code (test build) |
 | FFmpeg | 5.1.10.0.25-1 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
 | fheroes2 | 1.1.17.0.5-1 | Free re-creation of the Heroes of Might and Magic II engine |
-| Folio | 0.0.1.0.79-1 | Reader for PDF and ebook files, built on MuPDF |
+| Folio | 0.0.1.0.80-1 | Reader for PDF and ebook files, built on MuPDF |
 | FolioCJK | 1.0.0.1-1 | Chinese, Japanese and Korean font for Folio |
 | FolioOCR | 1.0.0.1-1 | Text recognition (OCR) for Folio, English |
 | FolioSpeech | 1.0.0.1-1 | Reading aloud for Folio (British English voice) |
@@ -36,7 +36,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | GTKLibs | 3.24.52.0.34-1 | GTK 3 for RISC OS: the shared libraries riscos-gtk programs use |
 | Julius | 1.8.0.0.1-1 | Open-source engine for Caesar III, the Roman city-building game |
 | L3afpad | 0.8.18.1.11.0.38-1 | L3afpad simple text editor (GTK 3) |
-| Lumen | 0.0.46.0.1-1 | Photo library and non-destructive photo editor |
+| Lumen | 0.0.47.0.1-1 | Photo library and non-destructive photo editor |
 | LumenHEIF | 1.4.0.1-1 | HEIF and AVIF photos in Lumen |
 | LumenLens | 1.0.0.1-1 | Lens profiles for Lumen's Lens Correction |
 | LumenRaw | 1.7.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
@@ -45,7 +45,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | MesaLibs | 20.3.5.0.28-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
-| Octave | 11.3.0.0.2-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
+| Octave | 11.3.0.0.6-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenTTD | 15.3.0.1-1 | Open-source transport simulation game (OpenTTD 15.3) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
 | OpenTTD-OpenSFX | 14.1.0.7-1 | Sound effects for OpenTTD (OpenSFX) |

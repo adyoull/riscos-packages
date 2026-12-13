@@ -8,20 +8,23 @@ Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: MesaLibs (>= 20.3.5.0.27), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
 Suggests: NetSurf
-Components: Apps.Science.!Octave (Movable LookAt)
+Components: Apps.Science.Octave (Movable)
 Homepage: https://github.com/adyoull/riscos-octave
 Description: GNU Octave 11.3: numerical computing, mostly MATLAB-compatible
  A high-level language for numerical computing, as a RISC OS desktop
  application: a console with Files, Workspace, Command History and Help
  windows; linear algebra (OpenBLAS), FFTs, sparse matrices, ODE/DAE
- solvers and optimisation; 2D and 3D figures drawn by the graphics
- hardware through MesaLibs and RISC3D, which you can rotate, zoom and
- save as PNG or JPEG. Scripts can show dialog boxes and put controls,
- menus and tables in figures; a Debug window steps through functions.
- A Study window builds a data study from menus and publishes it as a
- web page. Uses every core when the MWC module is loaded, one
- otherwise. Needs about 128 MB of free memory; SparkFS for zip and tar.
-Build-Map: !Octave -> Apps/Science/!Octave
+ solvers and optimisation, with Octave Forge's control, image, io,
+ optim, signal, statistics and other packages (pkg load). 2D and 3D
+ figures drawn by the graphics hardware through MesaLibs and RISC3D,
+ saved as PNG, JPEG, Draw, Sprite, PDF, EPS or SVG. Scripts can show
+ dialog boxes and put controls in figures; a Debug window steps through
+ functions; a Study window publishes a data study as a web page. Uses
+ every core when the MWC module is loaded, one otherwise. Installs in
+ Apps.Science.Octave (!Octave and Forge). Adds an Octave colouring mode
+ to StrongED the first time it runs. Needs about 128 MB of free memory;
+ SparkFS for zip and tar.
+Build-Map: Octave -> Apps/Science/Octave
 Build-Notice: Octave, packaged for PackMan from the release zip on
  https://github.com/adyoull/riscos-octave/releases
  .
@@ -30,4 +33,4 @@ Build-Notice: Octave, packaged for PackMan from the release zip on
  FFTW, OpenBLAS, GLPK, Qhull, ARPACK, PCRE2, FreeType, libpng, zlib,
  UnixLib and others) keep their own licences. The complete source is on
  the release page. The licences follow.
-Build-Copyright: !Octave/Licences
+Build-Copyright: Octave/!Octave/Licences
