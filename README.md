@@ -56,7 +56,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | RDPServer | 0.2.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.32.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.3.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
-| RISC3D | 0.15.0.3-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
+| RISC3D | 0.16.0.4-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
 | SolveSpace | 3.3.0.8-1 | Parametric 2D and 3D CAD (test build) |
 | TORCS | 1.3.7.0.7-1 | The Open Racing Car Simulator, a 3D racing game |
