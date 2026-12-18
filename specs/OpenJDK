@@ -1,0 +1,40 @@
+# Spec for tools/riscpkg.py: OpenJDK, from OpenJDK-riscos-<ver>.zip (!OpenJDK).
+# The release zip lacks OpenJDK's own LICENSE and ASSEMBLY_EXCEPTION, so
+# they come from the repository (Packages/sources/OpenJDK-25.0.5-licences.zip).
+Package: OpenJDK
+Section: Development
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: MesaLibs (>= 20.3.5.0.30), SharedUnixLibrary (>= 1.16), ARMEABISupport
+Suggests: RiscJAR
+Components: Apps.Development.!OpenJDK (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-openjdk
+Description: OpenJDK 25 (Java) for RISC OS
+ OpenJDK 25.0.5 with HotSpot's C1 JIT compiler: the command-line tools
+ (java, javac, jar, jshell, keytool and others) in a TaskWindow, and
+ AWT and Swing programs in ordinary Wimp windows, with a RISC OS look,
+ anti-aliased fonts, the clipboard, drag and drop and printing. OpenGL
+ programs work through JOGL and MesaLibs (on the GPU through RISC3D on a
+ Pi 4), and JNA lets Java call RISC OS shared libraries. With the MWC
+ module loaded, Java's threads can use the other cores. The User Guide
+ is on the icon bar menu. Needs ARMv7 with hard float. !OpenJDK carries
+ the ARMEABISupport 1.08 module: it loads it when none is loaded, and
+ offers to update an older one in !System. It checks its modules each
+ time Java starts and says what's missing.
+Build-Map: !OpenJDK -> Apps/Development/!OpenJDK
+Build-Notice: OpenJDK, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-openjdk/releases
+ .
+ OpenJDK is free software under the GNU General Public License,
+ version 2, with the Classpath Exception. The source and the RISC OS
+ patches are in the repository above. JOGL, GlueGen, JNA, libffi,
+ fontconfig, expat, ARMEABISupport, the Noto Emoji font and those in
+ !OpenJDK.legal keep their own licences. The licences follow.
+Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::LICENSE
+Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::ASSEMBLY_EXCEPTION
+Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::ADDITIONAL_LICENSE_INFO
+Build-Copyright: !OpenJDK/legal
+Build-Copyright: !OpenJDK/lib/fonts/NotoEmoji-OFL.txt,fff

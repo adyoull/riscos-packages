@@ -37,6 +37,9 @@ without Version) plus build fields starting "Build-":
   Build-Notice: text put at the top of RiscPkg/Copyright (continued lines)
   Build-Trigger: PostInstall triggers/<Pkg>/PostInstall  (optional; an
       Obey file in this repository, put in RiscPkg/Triggers)
+  A file whose name ends ",xxx" (a filetype suffix, from a zip made off
+  RISC OS) and that has no RISC OS filetype in the zip gets that type,
+  and loses the suffix.
   Build-Untyped: ffd                                      (optional)
       gives files the release zip left without a RISC OS filetype that
       type (UnixLib ports read their data files whatever their type);
@@ -155,9 +158,13 @@ def our_version(upstream, build, revision):
     if not re.match(r"^[0-9][A-Za-z0-9+.~]*$", upstream):
         raise Fail("upstream version %r: digits, letters and . + ~ only, "
                    "starting with a digit (no '-')" % upstream)
-    if not (str(build).isdigit() and int(build) > 0):
-        raise Fail("build number %r: a whole number from 1" % build)
-    return "%s.0.%d-%d" % (upstream, int(build), int(revision))
+    # A point release of a build (riscos1.1) keeps its dots: 1.1.
+    if not re.match(r"^[0-9]+(\.[0-9]+)*$", str(build)) or \
+            int(str(build).split(".")[0]) < 1:
+        raise Fail("build number %r: a whole number from 1, or one with "
+                   "point releases (1.1)" % build)
+    build = ".".join(str(int(p)) for p in str(build).split("."))
+    return "%s.0.%s-%d" % (upstream, build, int(revision))
 
 
 # ---------------------------------------------------------- control records
@@ -490,7 +497,7 @@ def build(args):
         stamp = time.mktime(newest + (0, 0, -1))
 
         # Map the release zip's paths to the package's.
-        out_entries, dropped = [], []
+        out_entries, dropped, suffix_types = [], [], {}
         for info in infos:
             n = info.filename
             dest, skip = None, False
@@ -507,6 +514,13 @@ def build(args):
                 if not info.is_dir():
                     dropped.append(n)
                 continue
+            # A zip made off RISC OS may give the filetype only as a ",xxx"
+            # suffix on the name: take the type from it and drop it.
+            if not info.is_dir() and arc0_type(info) is None:
+                m = re.search(r",([0-9a-fA-F]{3})$", dest)
+                if m:
+                    suffix_types[n] = int(m.group(1), 16)
+                    dest = dest[:m.start()]
             out_entries.append((info, dest))
         if not out_entries and not meta:
             raise Fail("nothing in %s matches the Build-Map" % args.source)
@@ -588,7 +602,11 @@ def build(args):
                     zi.create_system = info.create_system
                     zi.external_attr = info.external_attr
                     zi.extra = info.extra
-                    if not info.is_dir() and arc0_type(info) is None:
+                    if not info.is_dir() and info.filename in suffix_types:
+                        zi.extra = info.extra + arc0_extra(
+                            suffix_types[info.filename],
+                            time.mktime(info.date_time + (0, 0, -1)))
+                    elif not info.is_dir() and arc0_type(info) is None:
                         if untyped is None:
                             raise Fail("%s has no RISC OS filetype; give the spec a "
                                        "Build-Untyped: <type> line to set one"
