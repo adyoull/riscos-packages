@@ -37,4 +37,4 @@ Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::LICENSE
 Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::ASSEMBLY_EXCEPTION
 Build-Copyright: ../../Packages/sources/OpenJDK-25.0.5-licences.zip::ADDITIONAL_LICENSE_INFO
 Build-Copyright: !OpenJDK/legal
-Build-Copyright: !OpenJDK/lib/fonts/NotoEmoji-OFL.txt,fff
+Build-Copyright: !OpenJDK/lib/fonts/NotoEmoji-OFL.txt

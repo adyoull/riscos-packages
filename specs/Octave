@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: MesaLibs (>= 20.3.5.0.27), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
-Suggests: NetSurf
+Suggests: NetSurf, OpenJDK (>= 25.0.5.0.1.2)
 Components: Apps.Science.Octave (Movable)
 Homepage: https://github.com/adyoull/riscos-octave
 Description: GNU Octave 11.3: numerical computing, mostly MATLAB-compatible
@@ -23,7 +23,7 @@ Description: GNU Octave 11.3: numerical computing, mostly MATLAB-compatible
  every core when the MWC module is loaded, one otherwise. Installs in
  Apps.Science.Octave (!Octave and Forge). Adds an Octave colouring mode
  to StrongED the first time it runs. Needs about 128 MB of free memory;
- SparkFS for zip and tar.
+ SparkFS for zip and tar; Java calls go to !OpenJDK when it is installed.
 Build-Map: Octave -> Apps/Science/Octave
 Build-Notice: Octave, packaged for PackMan from the release zip on
  https://github.com/adyoull/riscos-octave/releases

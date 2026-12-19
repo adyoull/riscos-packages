@@ -6,7 +6,7 @@ Licence: Free
 Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: any
-Depends: OpenJDK (>= 25.0.5.0.1)
+Depends: OpenJDK (>= 25.0.5.0.1.2)
 Components: Apps.Development.!RiscJAR (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-openjdk
 Description: Turns a Java program into a RISC OS application
