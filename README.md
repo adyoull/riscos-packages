@@ -47,7 +47,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.10-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenJDK | 25.0.5.0.1.2-1 | OpenJDK 25 (Java) for RISC OS |
-| OpenTTD | 15.3.0.1-1 | Open-source transport simulation game (OpenTTD 15.3) |
+| OpenTTD | 16.0.0.1-1 | Open-source transport simulation game (OpenTTD 16.0) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
 | OpenTTD-OpenSFX | 14.1.0.7-1 | Sound effects for OpenTTD (OpenSFX) |
 | PCSX | 26.0.2-1 | PlayStation emulator (PCSX ReARMed) |
