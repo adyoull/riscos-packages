@@ -8,7 +8,7 @@ Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
 Recommends: FolioCJK
-Suggests: FolioSpeech, FolioOCR
+Suggests: FolioSpeech, FolioOCR, MWC
 Components: Apps.Document.!Folio (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-folio
 Description: Reader for PDF and ebook files, built on MuPDF

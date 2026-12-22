@@ -24,7 +24,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | CuraSlice | 5.14.0.0.6-1 | Slicer for 3D printers: STL models to G-code (test build) |
 | FFmpeg | 5.1.10.0.26-2 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
 | fheroes2 | 1.1.17.0.5-1 | Free re-creation of the Heroes of Might and Magic II engine |
-| Folio | 0.0.1.0.80-1 | Reader for PDF and ebook files, built on MuPDF |
+| Folio | 0.0.1.0.81-1 | Reader for PDF and ebook files, built on MuPDF |
 | FolioCJK | 1.0.0.1-1 | Chinese, Japanese and Korean font for Folio |
 | FolioOCR | 1.0.0.1-1 | Text recognition (OCR) for Folio, English |
 | FolioSpeech | 1.0.0.1-1 | Reading aloud for Folio (British English voice) |
@@ -47,7 +47,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | MWC | 1.18~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
 | MWCJobs | 1.18~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
-| Octave | 11.3.0.0.11-2 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
+| Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenJDK | 25.0.5.0.1.3-2 | OpenJDK 25 (Java) for RISC OS |
 | OpenTTD | 16.0.0.1-2 | Open-source transport simulation game (OpenTTD 16.0) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
@@ -71,10 +71,10 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | TORCS-Tracks-Road3 | 1.3.7.0.3-1 | Road tracks for TORCS (Corkscrew, E-Track 3 and seven more) |
 | TTF-Noto-Color-Emoji | 2.051.0.1-1 | Noto Color Emoji font for fontconfig programs |
 | TubeSearch | 0.2.0~rc18.0.1-1 | Search and browse YouTube, and play videos in Reel |
-| VCMI | 1.7.5.0.3-1 | Open-source engine for Heroes of Might and Magic III |
+| VCMI | 1.7.5.0.3-2 | Open-source engine for Heroes of Might and Magic III |
 | VPUFirmware | 1.01.0.1-1 | Fetches NXP's VPU firmware, for H.264 video on an ARMX6 |
 | Warzone2100 | 2.3.9.0.17-1 | Real-time strategy game (Warzone 2100 2.3.9) |
-| YSFlight | 0.0.2-2 | Free flight simulator (YSFlight Community Edition) |
+| YSFlight | 0.0.3-1 | Free flight simulator (YSFlight Community Edition) |
 
 ## Version numbers
 

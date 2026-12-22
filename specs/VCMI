@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
-Suggests: GOGImport
+Suggests: GOGImport, MWC
 Components: Apps.Games.!VCMI (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-vcmi
 Description: Open-source engine for Heroes of Might and Magic III

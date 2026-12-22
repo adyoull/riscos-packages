@@ -6,7 +6,8 @@ Licence: Free
 Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
-Depends: MesaLibs (>= 20.3.5.0.21), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
+Depends: MesaLibs (>= 20.3.5.0.33), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
+Suggests: MWC
 Components: Apps.Games.!YSFlight (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-ysflight
 Description: Free flight simulator (YSFlight Community Edition)
