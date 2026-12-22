@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: MesaLibs (>= 20.3.5.0.27), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
-Suggests: NetSurf, OpenJDK (>= 25.0.5.0.1.2)
+Suggests: NetSurf, OpenJDK (>= 25.0.5.0.1.2), MWC
 Components: Apps.Science.Octave (Movable)
 Homepage: https://github.com/adyoull/riscos-octave
 Description: GNU Octave 11.3: numerical computing, mostly MATLAB-compatible

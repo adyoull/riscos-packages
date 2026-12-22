@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
-Suggests: VPUFirmware
+Suggests: VPUFirmware, MWC
 Components: Apps.Video.!Reel (Movable LookAt), Apps.Video.!ReelEGL (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-ffmpeg
 Description: Video player for the RISC OS desktop, built on FFmpeg

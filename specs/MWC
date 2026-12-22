@@ -1,0 +1,35 @@
+# Spec for tools/riscpkg.py: MWC (MultiWorkerCores), from MWC-<ver>.zip (riscos-mwc).
+# Installed as the release's ReadMe says: !Cores in Utilities, and PreDesk-MWC
+# in !Boot.Choices.Boot.PreDesk (ToBeLoaded), which runs
+# <Boot$Dir>.^.Utilities.!Cores.LoadMWC at start-up. So !Cores isn't Movable.
+Package: MWC
+Section: System
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32
+Components: Utilities.!Cores (LookAt)
+Homepage: https://github.com/adyoull/riscos-mwc
+Description: Lets programs use a multicore machine's other cores (beta)
+ MWC (MultiWorkerCores) lets RISC OS programs run threads on cores 1 to
+ 3, on the stock ROM; RISC OS, the desktop and every task stay on core
+ 0. Programs have to ask for it: those built with UnixLib 5.0.3.13 or
+ later that turn it on (Reel, Strada, OpenJDK, Octave, Lumen and others)
+ use it when it's loaded, and run as before when it isn't. !Cores shows
+ each core's load, tasks, threads and memory, and holds the MWC module
+ for the Raspberry Pi 4, 400 and CM4, i.MX6 boards such as R-Comp's
+ ARMX6, and RISC OS on Linux; MWC refuses to load on other machines.
+ !Cores goes in Utilities, and MWC is loaded at every start-up (from
+ !Boot's PreDesk); restart after installing, and on an ARMX6 switch it
+ off and on. Only one multicore module can be loaded at a time. This is
+ a beta: keep copies of anything you'd miss.
+Build-Map: MWC/!Cores -> Utilities/!Cores
+Build-Map: MWC/PreDesk-MWC -> ToBeLoaded/PreDesk-MWC
+Build-Map: MWC/ -> -
+Build-Notice: MWC, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-mwc/releases
+ .
+ MWC and !Cores are Copyright (c) 2026 Andrew Youll, under the MIT
+ licence, which follows.
+Build-Copyright: MWC/LICENSE

@@ -1,0 +1,24 @@
+# Spec for tools/riscpkg.py: MWCJobs, from MWCJobs-<ver>.zip (riscos-mwc).
+Package: MWCJobs
+Section: Development
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32
+Recommends: MWC
+Components: Apps.Development.MWCJobs (Movable)
+Homepage: https://github.com/adyoull/riscos-mwc
+Description: MWC's library for DDE C, GCC C and BBC BASIC programs (beta)
+ A small library that lets programs written without UnixLib share work
+ between a multicore machine's cores through MWC: a ready-made library
+ for the DDE, source for GCC, and a BASIC library, with demos (RunBASIC,
+ RunC) and a developer guide. Programs using it run on one core when
+ MWC isn't loaded.
+Build-Map: MWCJobs -> Apps/Development/MWCJobs
+Build-Notice: MWCJobs, part of MWC, packaged for PackMan from the release
+ zip on https://github.com/adyoull/riscos-mwc/releases
+ .
+ MWCJobs is Copyright (c) 2026 Andrew Youll, under the MIT licence,
+ which follows.
+Build-Copyright: MWCJobs/LICENSE

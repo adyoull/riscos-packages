@@ -9,7 +9,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: MesaLibs (>= 20.3.5.0.30), SharedUnixLibrary (>= 1.16), ARMEABISupport
-Suggests: RiscJAR
+Suggests: RiscJAR, MWC
 Components: Apps.Development.!OpenJDK (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-openjdk
 Description: OpenJDK 25 (Java) for RISC OS

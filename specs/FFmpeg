@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
-Suggests: VPUFirmware
+Suggests: VPUFirmware, MWC
 Components: Apps.Video.!FFmpeg5 (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-ffmpeg
 Description: FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON

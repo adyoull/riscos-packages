@@ -7,7 +7,7 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: MesaLibs (>= 20.3.5.0.24), SharedUnixLibrary (>= 1.16), ARMEABISupport, RISC3D
-Suggests: CuraSlice
+Suggests: CuraSlice, MWC
 Components: Apps.Graphics.!SolveSpace (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-solvespace
 Description: Parametric 2D and 3D CAD (test build)
