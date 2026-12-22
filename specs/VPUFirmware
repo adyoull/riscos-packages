@@ -1,0 +1,30 @@
+# Spec for tools/riscpkg.py: VPUFirmware, from Reel-<ver>.zip (riscos-ffmpeg).
+# The same !VPUFirmware is in the FFmpeg zip; it is packaged once, here.
+Package: VPUFirmware
+Section: Video
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
+Components: Apps.Video.!VPUFirmware (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-ffmpeg
+Description: Fetches NXP's VPU firmware, for H.264 video on an ARMX6
+ On an R-Comp ARMX6, Reel, ReelEGL and FFmpeg can decode H.264 on the
+ i.MX6's video decoder (the VPU) instead of the CPU, once NXP's
+ firmware is installed. NXP's licence doesn't allow it to be included,
+ so VPUFirmware downloads it from www.nxp.com, shows you NXP's licence,
+ and installs it in Choices:ReelHWAccel only if you accept. Only the
+ ARMX6 needs it. Needs RISC OS 5.28 or later (AcornSSL) and a network
+ connection.
+Build-Map: !VPUFirmware -> Apps/Video/!VPUFirmware
+Build-Notice: VPUFirmware, part of riscos-ffmpeg, packaged for PackMan
+ from the release zip on https://github.com/adyoull/riscos-ffmpeg/releases
+ .
+ VPUFirmware is free software under the GNU General Public License,
+ version 2 or later; its source is in !VPUFirmware.docs.source. It
+ contains none of NXP's firmware: that stays under NXP's own licence,
+ which VPUFirmware shows before installing it. The licences of the
+ libraries built into it follow.
+Build-Copyright: !VPUFirmware/docs/Licences

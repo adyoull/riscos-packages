@@ -22,7 +22,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | ClassiCube | 1.3.9.0.3-1 | Block-building game compatible with Minecraft Classic |
 | ClawsMail | 4.4.0.0.29-1 | Claws Mail email client (GTK 3) |
 | CuraSlice | 5.14.0.0.6-1 | Slicer for 3D printers: STL models to G-code (test build) |
-| FFmpeg | 5.1.10.0.25-1 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
+| FFmpeg | 5.1.10.0.26-1 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
 | fheroes2 | 1.1.17.0.5-1 | Free re-creation of the Heroes of Might and Magic II engine |
 | Folio | 0.0.1.0.80-1 | Reader for PDF and ebook files, built on MuPDF |
 | FolioCJK | 1.0.0.1-1 | Chinese, Japanese and Korean font for Folio |
@@ -55,7 +55,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | PThreadTicker | 0.04.0.1-1 | Keeps threaded UnixLib programs safe in the desktop |
 | RDPClient | 0.93.4.0.1-1 | Remote Desktop (RDP) client, a port of rdesktop 1.6.0 |
 | RDPServer | 0.2.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
-| Reel | 0.1.32.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
+| Reel | 0.1.33.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.3.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
 | RISC3D | 0.20.0.2-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | RiscJAR | 0.14.0.1-1 | Turns a Java program into a RISC OS application |
@@ -70,6 +70,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | TTF-Noto-Color-Emoji | 2.051.0.1-1 | Noto Color Emoji font for fontconfig programs |
 | TubeSearch | 0.2.0~rc15.0.1-1 | Search and browse YouTube, and play videos in Reel |
 | VCMI | 1.7.5.0.2-1 | Open-source engine for Heroes of Might and Magic III |
+| VPUFirmware | 1.01.0.1-1 | Fetches NXP's VPU firmware, for H.264 video on an ARMX6 |
 | Warzone2100 | 2.3.9.0.17-1 | Real-time strategy game (Warzone 2100 2.3.9) |
 | YSFlight | 0.0.2-2 | Free flight simulator (YSFlight Community Edition) |
 
