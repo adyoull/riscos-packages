@@ -58,7 +58,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | RDPClient | 0.93.4.0.1-1 | Remote Desktop (RDP) client, a port of rdesktop 1.6.0 |
 | RDPServer | 0.2.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.33.0.1-2 | Video player for the RISC OS desktop, built on FFmpeg |
-| ReelEdit | 0.3~beta.3.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
+| ReelEdit | 0.3~beta.4.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
 | RISC3D | 0.20.0.2-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | RiscJAR | 0.14.0.1-1 | Turns a Java program into a RISC OS application |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |

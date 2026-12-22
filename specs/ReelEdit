@@ -7,19 +7,23 @@ Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
 Standards-Version: 0.4.0
 Environment: arm32, vfpv3
 Depends: SharedUnixLibrary (>= 1.16), ARMEABISupport
+Suggests: MWC
 Components: Apps.Video.!ReelEdit (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-reeledit
 Description: Non-linear video editor, built on MLT and FFmpeg
- Cut, trim, move, split and roll clips; fades, dissolves and wipes; a
- clip's colour and looks, pan and zoom, special effects, freeze frames
- and countdowns; sound clean-up, levels, loudness and audio tracks;
- logos, picture in picture (with keyframes), green screen and titles in
- RISC OS fonts; slow, fast and reverse motion; render previews and
- proxies; autosave. Exports MP4 (H.264 and AAC) with the Pi's VideoCore
- encoder, typed as a video (&FB2). Needs a Raspberry Pi 2, 3 or 4;
- gpu_mem=128 for 1080p. The User Guide is inside (F1).
+ Cut, trim, move, split, roll, slip and slide clips; markers and
+ snapshots; fades, dissolves, wipes and moving transitions; a clip's
+ colour, looks and LUTs, colour keys, crop and turn, pan and zoom, blur
+ and other effects, freeze frames and countdowns; sound clean-up, volume
+ keys, ducking, loudness and audio tracks; logos, picture in picture
+ (with keyframes), green screen, titles in RISC OS fonts (moving too) and
+ subtitles; slow, fast and reverse motion; render previews and proxies;
+ autosave. Exports MP4 with the Pi's VideoCore encoder, MKV, animated GIF,
+ MP3 and WAV. With MultiWorkerCores loaded it uses a Pi 4's other cores.
+ Needs a Raspberry Pi 2, 3 or 4; gpu_mem=128 for 1080p. The User Guide is
+ inside (F1).
  .
- This is a beta (Beta 3).
+ This is a beta (Beta 4).
 Build-Map: !ReelEdit -> Apps/Video/!ReelEdit
 Build-Notice: ReelEdit, packaged for PackMan from the release zip on
  https://github.com/adyoull/riscos-reeledit/releases
