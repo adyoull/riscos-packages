@@ -68,7 +68,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | TORCS-Tracks-Road2 | 1.3.7.0.3-1 | Road tracks for TORCS (Brondehach, Wheel 1 and 2, Alpine 2) |
 | TORCS-Tracks-Road3 | 1.3.7.0.3-1 | Road tracks for TORCS (Corkscrew, E-Track 3 and seven more) |
 | TTF-Noto-Color-Emoji | 2.051.0.1-1 | Noto Color Emoji font for fontconfig programs |
-| TubeSearch | 0.2.0~rc15.0.1-1 | Search and browse YouTube, and play videos in Reel |
+| TubeSearch | 0.2.0~rc18.0.1-1 | Search and browse YouTube, and play videos in Reel |
 | VCMI | 1.7.5.0.2-1 | Open-source engine for Heroes of Might and Magic III |
 | VPUFirmware | 1.01.0.1-1 | Fetches NXP's VPU firmware, for H.264 video on an ARMX6 |
 | Warzone2100 | 2.3.9.0.17-1 | Real-time strategy game (Warzone 2100 2.3.9) |
