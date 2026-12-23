@@ -44,8 +44,8 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
 | MesaLibs | 20.3.5.0.33-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
-| MWC | 1.18~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
-| MWCJobs | 1.18~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
+| MWC | 1.19~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
+| MWCJobs | 1.19~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenJDK | 25.0.5.0.1.3-2 | OpenJDK 25 (Java) for RISC OS |
