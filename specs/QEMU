@@ -1,0 +1,34 @@
+# Spec for tools/riscpkg.py: QEMU (a PC emulator), from QEMU-<ver>.zip (riscos-qemu).
+Package: QEMU
+Section: Emulation
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: MesaLibs (>= 20.3.5.0.36), SharedUnixLibrary (>= 1.16), ARMEABISupport
+Suggests: MWC
+Components: Apps.Emulation.!QEMU (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-qemu
+Description: A PC in a window: QEMU 10.2, emulating a 486 to a Pentium III (beta)
+ Runs emulated PCs on the RISC OS desktop, so far mostly with Windows 95,
+ which runs unchanged. A Choices window sets up as many PCs as you like,
+ makes new discs, takes disc, CD and floppy images, and starts them from
+ the icon bar. The picture is shown by the graphics processor through
+ RISC3D, and an emulated 3dfx Voodoo card gives Windows Direct3D; Sound
+ Blaster 16 sound (with SharedSoundBuffer and StreamManager) and
+ networking. With MWC loaded the PC runs on another core, beside the
+ desktop; it works on one core too. The User Guide is on the icon bar
+ menu. You need your own copy of the system the PC is to run: none is
+ supplied. This is a beta.
+Build-Map: !QEMU -> Apps/Emulation/!QEMU
+Build-Untyped: ffd
+Build-Notice: QEMU, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-qemu/releases
+ .
+ QEMU and its RISC OS port are free software under the GNU General
+ Public License, version 2 (COPYING); the libraries and BIOS images in
+ it keep their own licences, listed in !QEMU.Licences.!ReadMe. The
+ complete source is on the release page. The licences follow.
+Build-Copyright: !QEMU/COPYING,fff
+Build-Copyright: !QEMU/Licences

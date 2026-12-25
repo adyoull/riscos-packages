@@ -159,11 +159,13 @@ def our_version(upstream, build, revision):
         raise Fail("upstream version %r: digits, letters and . + ~ only, "
                    "starting with a digit (no '-')" % upstream)
     # A point release of a build (riscos1.1) keeps its dots: 1.1.
-    if not re.match(r"^[0-9]+(\.[0-9]+)*$", str(build)) or \
-            int(str(build).split(".")[0]) < 1:
+    # A point release of a build (riscos1.1) keeps its dots: 1.1. A test
+    # release of a build (riscos1-beta1) is 1~beta1, below 1 itself.
+    m = re.match(r"^([0-9]+(?:\.[0-9]+)*)(~[A-Za-z0-9.]+)?$", str(build))
+    if not m or int(m.group(1).split(".")[0]) < 1:
         raise Fail("build number %r: a whole number from 1, or one with "
-                   "point releases (1.1)" % build)
-    build = ".".join(str(int(p)) for p in str(build).split("."))
+                   "point releases (1.1), or a test release (1~beta1)" % build)
+    build = ".".join(str(int(p)) for p in m.group(1).split(".")) + (m.group(2) or "")
     return "%s.0.%s-%d" % (upstream, build, int(revision))
 
 
