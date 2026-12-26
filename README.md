@@ -23,7 +23,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | ClawsMail | 4.4.0.0.29-1 | Claws Mail email client (GTK 3) |
 | CuraSlice | 5.14.0.0.6-1 | Slicer for 3D printers: STL models to G-code (test build) |
 | FFmpeg | 5.1.10.0.27-1 | FFmpeg 5.1 LTS (ffmpeg, ffprobe, ffplay) for ARMv7 NEON |
-| fheroes2 | 1.1.17.0.5-1 | Free re-creation of the Heroes of Might and Magic II engine |
+| fheroes2 | 1.1.18.0.14-1 | Free re-creation of the Heroes of Might and Magic II engine |
 | Folio | 0.0.1.0.82-1 | Reader for PDF and ebook files, built on MuPDF |
 | FolioCJK | 1.0.0.1-1 | Chinese, Japanese and Korean font for Folio |
 | FolioOCR | 1.0.0.1-1 | Text recognition (OCR) for Folio, English |
