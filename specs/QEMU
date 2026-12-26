@@ -30,5 +30,5 @@ Build-Notice: QEMU, packaged for PackMan from the release zip on
  Public License, version 2 (COPYING); the libraries and BIOS images in
  it keep their own licences, listed in !QEMU.Licences.!ReadMe. The
  complete source is on the release page. The licences follow.
-Build-Copyright: !QEMU/COPYING,fff
+Build-Copyright: !QEMU/COPYING
 Build-Copyright: !QEMU/Licences
