@@ -48,7 +48,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | MWCJobs | 1.19~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
-| OpenJDK | 25.0.5.0.1.3-2 | OpenJDK 25 (Java) for RISC OS |
+| OpenJDK | 25.0.5.0.1.4-1 | OpenJDK 25 (Java) for RISC OS |
 | OpenTTD | 16.0.0.1-2 | Open-source transport simulation game (OpenTTD 16.0) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
 | OpenTTD-OpenSFX | 14.1.0.7-1 | Sound effects for OpenTTD (OpenSFX) |
@@ -61,7 +61,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | Reel | 0.1.34.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.4.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
 | RISC3D | 0.20.0.4-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
-| RiscJAR | 0.14.0.1-1 | Turns a Java program into a RISC OS application |
+| RiscJAR | 0.16.0.1-1 | Turns a Java program into a RISC OS application |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
 | SolveSpace | 3.3.0.9-2 | Parametric 2D and 3D CAD (test build) |
 | TORCS | 1.3.7.0.7-1 | The Open Racing Car Simulator, a 3D racing game |
