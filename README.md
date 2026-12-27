@@ -32,7 +32,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | Geany | 2.1.0.17-1 | Geany programmer's editor (GTK 3) |
 | Gnumeric | 1.12.62.0.26-1 | Gnumeric spreadsheet (GTK 3) |
 | GOGImport | 1.0.0.1-1 | Gets Heroes III's files out of the GOG installer for VCMI |
-| Groove | 0.4.5.0.1-1 | Music studio: loops, drums, piano roll, recording |
+| Groove | 0.4.5.0.1-2 | Music studio: loops, drums, piano roll, recording |
 | GTKLibs | 3.24.52.0.34-1 | GTK 3 for RISC OS: the shared libraries riscos-gtk programs use |
 | Julius | 1.8.0.0.1-1 | Open-source engine for Caesar III, the Roman city-building game |
 | L3afpad | 0.8.18.1.11.0.38-1 | L3afpad simple text editor (GTK 3) |
@@ -42,7 +42,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | LumenRaw | 1.7.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
 | LumenWebP | 1.0.0.1-1 | WebP pictures in Lumen |
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
-| MesaLibs | 20.3.5.0.36-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
+| MesaLibs | 20.3.5.0.38-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | MWC | 1.24~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
 | MWCJobs | 1.19~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
