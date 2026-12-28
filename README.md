@@ -48,7 +48,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | MWCJobs | 1.19~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
-| OpenJDK | 25.0.5.0.1.4-1 | OpenJDK 25 (Java) for RISC OS |
+| OpenJDK | 25.0.5.0.1.5-1 | OpenJDK 25 (Java) for RISC OS |
 | OpenTTD | 16.0.0.1-2 | Open-source transport simulation game (OpenTTD 16.0) |
 | OpenTTD-OpenMSX | 14.1.0.7-1 | Music for OpenTTD (OpenMSX) |
 | OpenTTD-OpenSFX | 14.1.0.7-1 | Sound effects for OpenTTD (OpenSFX) |
