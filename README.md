@@ -44,7 +44,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
 | MesaLibs | 20.3.5.0.38-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
-| MWC | 1.24~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
+| MWC | 1.27~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
 | MWCJobs | 1.19~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
@@ -60,7 +60,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | RDPServer | 0.2.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.34.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.4.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
-| RISC3D | 0.20.0.4-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
+| RISC3D | 0.20.0.5-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | RiscJAR | 0.16.0.1-1 | Turns a Java program into a RISC OS application |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
 | SolveSpace | 3.3.0.9-2 | Parametric 2D and 3D CAD (test build) |
