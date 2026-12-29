@@ -10,17 +10,19 @@ Depends: MesaLibs (>= 20.3.5.0.36), SharedUnixLibrary (>= 1.16), ARMEABISupport
 Suggests: MWC
 Components: Apps.Emulation.!QEMU (Movable LookAt)
 Homepage: https://github.com/adyoull/riscos-qemu
-Description: A PC in a window: QEMU 10.2, emulating a 486 to a Pentium III (beta)
- Runs emulated PCs on the RISC OS desktop, so far mostly with Windows 95,
- which runs unchanged. A Choices window sets up as many PCs as you like,
- makes new discs, takes disc, CD and floppy images, and starts them from
- the icon bar. The picture is shown by the graphics processor through
- RISC3D, and an emulated 3dfx Voodoo card gives Windows Direct3D; Sound
- Blaster 16 sound (with SharedSoundBuffer and StreamManager) and
- networking. With MWC loaded the PC runs on another core, beside the
- desktop; it works on one core too. The User Guide is on the icon bar
- menu. You need your own copy of the system the PC is to run: none is
- supplied. This is a beta.
+Description: PCs and Power Macs in a window: QEMU 10.2 (beta)
+ Runs emulated PCs, from a 486 to a Pentium III, and Power Macs (G3 or
+ G4, for Mac OS 9) on the RISC OS desktop. Windows 95 runs unchanged. A
+ Choices window sets up as many computers as you like, makes new discs,
+ takes disc, CD and floppy images, and starts them from the icon bar.
+ The picture is shown by the graphics processor through RISC3D; an
+ emulated 3dfx Voodoo card and the RISC3D GFX card (Direct3D up to
+ DirectX 7, OpenGL and QuickDraw 3D on the Mac, drivers supplied) draw
+ games' 3D on it. Sound (with SharedSoundBuffer and StreamManager) and
+ networking. With MWC loaded the computer runs on another core, beside
+ the desktop; it works on one core too. The User Guide is on the icon
+ bar menu. You need your own copy of the system the computer is to run:
+ none is supplied. This is a beta.
 Build-Map: !QEMU -> Apps/Emulation/!QEMU
 Build-Untyped: ffd
 Build-Notice: QEMU, packaged for PackMan from the release zip on
