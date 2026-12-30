@@ -55,7 +55,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | PCSX | 26.0.2-1 | PlayStation emulator (PCSX ReARMed) |
 | PDFS | 0.16.3.0.1-1 | Phones, tablets and cameras (MTP) as discs |
 | PThreadTicker | 0.04.0.1-1 | Keeps threaded UnixLib programs safe in the desktop |
-| QEMU | 10.2.0.0.1~beta3-1 | PCs and Power Macs in a window: QEMU 10.2 (beta) |
+| QEMU | 10.2.0.0.1~beta4-1 | PCs and Power Macs in a window: QEMU 10.2 (beta) |
 | RDPClient | 0.93.4.0.1-1 | Remote Desktop (RDP) client, a port of rdesktop 1.6.0 |
 | RDPServer | 0.3.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.34.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
