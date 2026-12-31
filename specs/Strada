@@ -1,0 +1,35 @@
+# Spec for tools/riscpkg.py: Strada, the web browser, from Strada-<ver>.zip
+# (github.com/adyoull/riscos-webkit). Our own app: upstream = its version.
+Package: Strada
+Section: Network
+Priority: Optional
+Licence: Free
+Maintainer: Andrew Youll <adyoull@users.noreply.github.com>
+Standards-Version: 0.4.0
+Environment: arm32, vfpv3
+Depends: MesaLibs (>= 20.3.5.0.39), SharedUnixLibrary (>= 1.16), ARMEABISupport, CryptRandom
+Suggests: MWC, VPUFirmware
+Components: Apps.Network.!Strada (Movable LookAt)
+Homepage: https://github.com/adyoull/riscos-webkit
+Description: A web browser built from WebKitGTK 2.54 (public beta)
+ Strada shows today's web pages: HTML, CSS, SVG, canvas, web fonts and
+ forms; JavaScript, web workers and WebAssembly, compiled to ARM code as
+ pages run; WebGL on a Pi 4 and an ARMX6 with RISC3D; TLS 1.3, HTTP/2
+ and Brotli. It plays YouTube, BBC iPlayer and other H.264 and AAC
+ streams, with the video decoder on a Pi or an ARMX6 where it can. Tabs,
+ printing, a home page and a user guide on the toolbar's menu. It uses
+ the other cores with MWC and the graphics chip through RISC3D, and
+ works without them, only slower. Needs an ARMv7 processor with NEON,
+ RISC OS 5, about 500 MB of free memory for a page or two (1 GB or more
+ for several) and a 32 thousand or 16 million colour mode. It carries
+ ARMEABISupport 1.08 and offers to update an older one. This is a beta.
+Build-Map: !Strada -> Apps/Network/!Strada
+Build-Notice: Strada, packaged for PackMan from the release zip on
+ https://github.com/adyoull/riscos-webkit/releases
+ .
+ The RISC OS port is Copyright (c) 2026 Andrew Youll. WebKit is under
+ the LGPL and BSD licences; with ReelHWAccel (GPL version 2 only) and x264
+ (GPL) in it, the program as built is under the GNU GPL version 2. The
+ source and build scripts are at the address above. The licences of
+ everything in it follow (!Strada.Licences).
+Build-Copyright: !Strada/Licences

@@ -45,7 +45,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | MesaLibs | 20.3.5.0.39-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | MWC | 1.35~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
-| MWCJobs | 1.35~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
+| MWCJobs | 1.35.1~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
 | NetStats | 1.06.0.1-1 | Network statistics: traffic graphs, connections and LAN devices |
 | Octave | 11.3.0.0.12-1 | GNU Octave 11.3: numerical computing, mostly MATLAB-compatible |
 | OpenJDK | 25.0.5.0.1.5-1 | OpenJDK 25 (Java) for RISC OS |
@@ -60,10 +60,11 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | RDPServer | 0.3.0.1-1 | Remote Desktop (RDP) server for the RISC OS desktop |
 | Reel | 0.1.34.0.1-1 | Video player for the RISC OS desktop, built on FFmpeg |
 | ReelEdit | 0.3~beta.4.0.1-1 | Non-linear video editor, built on MLT and FFmpeg |
-| RISC3D | 0.20.0.5-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
+| RISC3D | 0.20.0.6-1 | RISC OS's 3D driver interface, so Mesa programs use the GPU |
 | RiscJAR | 0.16.0.1-1 | Turns a Java program into a RISC OS application |
 | SoftMIDI | 0.5.0.0.1-1 | General MIDI SoundFont and the *MIDIPlay player |
 | SolveSpace | 3.3.0.9-2 | Parametric 2D and 3D CAD (test build) |
+| Strada | 1.0.0.489.0.1-1 | A web browser built from WebKitGTK 2.54 (public beta) |
 | TORCS | 1.3.7.0.7-1 | The Open Racing Car Simulator, a 3D racing game |
 | TORCS-Tracks | 1.3.7.0.3-1 | All 29 extra tracks for TORCS |
 | TORCS-Tracks-DirtOval | 1.3.7.0.3-1 | Dirt and oval tracks for TORCS |
