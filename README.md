@@ -42,7 +42,7 @@ also need CaCertificates installed, as the list is fetched over https. The list 
 | LumenRaw | 1.7.0.1-1 | Camera raw files in Lumen (LibRaw 0.22.3) |
 | LumenWebP | 1.0.0.1-1 | WebP pictures in Lumen |
 | Matinee | 0.1.1.0.1-1 | Plex, Jellyfin and DLNA media client with a built-in player |
-| MesaLibs | 20.3.5.0.39-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
+| MesaLibs | 20.3.5.0.40-1 | OpenGL, EGL, GLU, GLUT, SDL 2 and OpenAL as shared libraries |
 | mtPaint | 3.50.14.0.19-1 | mtPaint painting program (GTK 3) |
 | MWC | 1.35~beta.0.1-1 | Lets programs use a multicore machine's other cores (beta) |
 | MWCJobs | 1.35.1~beta.0.1-1 | MWC's library for DDE C, GCC C and BBC BASIC programs (beta) |
